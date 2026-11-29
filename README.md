@@ -478,6 +478,7 @@ A list of all packages for [roblox-ts](https://roblox-ts.com/).
 - [@rbxts/netbuilder](https://www.npmjs.com/package/@rbxts/netbuilder) - Abstract and declarative networking library for Roblox
 - [@rbxts/netto](https://www.npmjs.com/package/@rbxts/netto)
 - [@rbxts/neturl](https://www.npmjs.com/package/@rbxts/neturl) - URL and Query string parser, builder, normalizer
+- [@rbxts/netweave](https://www.npmjs.com/package/@rbxts/netweave) - netweave for roblox-ts: typed, rate-limited and authorized networking for Roblox, declared once per channel
 - [@rbxts/networked-signals](https://www.npmjs.com/package/@rbxts/networked-signals) - A TypeScript wrapper for RemoteEvents that provides a type-safe interface for networked events in a Roblox game.
 - [@rbxts/next-roblox](https://www.npmjs.com/package/@rbxts/next-roblox) - A Next.js-inspired routing library for Roblox using @rbxts/react.
 - [@rbxts/nextcast](https://www.npmjs.com/package/@rbxts/nextcast) - A FastCast-like method for simulating projectile physics.
