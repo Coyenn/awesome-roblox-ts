@@ -898,7 +898,9 @@ A list of all packages for [roblox-ts](https://roblox-ts.com/).
 - [@rbxts/vfx-system](https://www.npmjs.com/package/@rbxts/vfx-system) - A system that utilizes shared classes to provide user abstraction for manipulating visual effects.
 - [@rbxts/vide](https://www.npmjs.com/package/@rbxts/vide) - A reactive Luau library for creating UI
 - [@rbxts/vide-charm](https://www.npmjs.com/package/@rbxts/vide-charm) - Vide bindings for Charm state management
+- [@rbxts/vide-foundation](https://www.npmjs.com/package/@rbxts/vide-foundation) - Roblox's Foundation design system for Vide
 - [@rbxts/vide-ripple](https://www.npmjs.com/package/@rbxts/vide-ripple) - Vide bindings for Ripple spring animation
+- [@rbxts/vide-topbar](https://www.npmjs.com/package/@rbxts/vide-topbar) - Topbar icons for Vide, drawn with Foundation
 - [@rbxts/viewport-model](https://www.npmjs.com/package/@rbxts/viewport-model) - Typings of Lua class to calculate camera distance/cframe for fitting models into viewport frames
 - [@rbxts/viewportcanvas](https://www.npmjs.com/package/@rbxts/viewportcanvas) - A greedy meshed canvas for arbitrary drawings on Roblox
 - [@rbxts/viewportmodel](https://www.npmjs.com/package/@rbxts/viewportmodel) - Type script version of the EgoMoose module "ViewportModel.lua". It's a module calculating the camera position to fit a model in the viewport frame.
