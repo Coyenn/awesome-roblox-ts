@@ -25,6 +25,7 @@ A list of all packages for [roblox-ts](https://roblox-ts.com/).
 - [@rbxts/animation-replicator](https://www.npmjs.com/package/@rbxts/animation-replicator)
 - [@rbxts/api-dump-fetcher](https://www.npmjs.com/package/@rbxts/api-dump-fetcher) - Fully types MaximumADHD Api-Dump (mostly for plugins)
 - [@rbxts/app-forge](https://www.npmjs.com/package/@rbxts/app-forge) - An App Manager for Vide
+- [@rbxts/archievery](https://www.npmjs.com/package/@rbxts/archievery) - Archievery v3 API client for Roblox game servers: named keys, Secrets Store, retries, idempotency, rate limits and caching.
 - [@rbxts/array-utils](https://www.npmjs.com/package/@rbxts/array-utils) - Extra utility methods for roblox-ts arrays
 - [@rbxts/asciify](https://www.npmjs.com/package/@rbxts/asciify) - Package to convert UTF-8 to ASCII with minimal loss
 - [@rbxts/assert_eq](https://www.npmjs.com/package/@rbxts/assert_eq)
