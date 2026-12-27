@@ -829,7 +829,6 @@ A list of all packages for [roblox-ts](https://roblox-ts.com/).
 - [@rbxts/tally-store](https://www.npmjs.com/package/@rbxts/tally-store) - A Roblox TypeScript library for managing in-game global counters stores.
 - [@rbxts/task-event-emitter](https://www.npmjs.com/package/@rbxts/task-event-emitter) - Event emitter for roblox-ts using stravant's GoodSignal
 - [@rbxts/task-queue](https://www.npmjs.com/package/@rbxts/task-queue) - Queue of cancellable tasks that is shifted and resumed whenever a task finishes
-- [@rbxts/teakzc-crunchyroll](https://www.npmjs.com/package/@rbxts/teakzc-crunchyroll) - just a fork of @rbxts/crunchyroll
 - [@rbxts/test-cloud-testez](https://www.npmjs.com/package/@rbxts/test-cloud-testez) - Lightweight testing tool for running TestEZ tests in Roblox Cloud and Studio environments with direct API calls, supporting both TypeScript and Lua projects
 - [@rbxts/test-packages](https://www.npmjs.com/package/@rbxts/test-packages)
 - [@rbxts/tester](https://www.npmjs.com/package/@rbxts/tester) - Minimal jest-like test framework for roblox-ts
