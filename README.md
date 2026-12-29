@@ -209,6 +209,7 @@ A list of all packages for [roblox-ts](https://roblox-ts.com/).
 - [@rbxts/djecs](https://www.npmjs.com/package/@rbxts/djecs) - Stupidly fast Entity Component System
 - [@rbxts/document-service](https://www.npmjs.com/package/@rbxts/document-service) - DocumentService is a strictly typed Luau library for saving data with Roblox DataStores. It can be used for sesssion-locked data, such as player data, or for non-session-locked data, like shared groups or houses.
 - [@rbxts/dodge](https://www.npmjs.com/package/@rbxts/dodge) - This is a rewrite of Spark in roblox-ts.
+- [@rbxts/dollcode](https://www.npmjs.com/package/@rbxts/dollcode) - Encode and decode dollcode, a base-3 notation for numbers and text written with the glyphs ▖ ▘ ▌
 - [@rbxts/droblox-core](https://www.npmjs.com/package/@rbxts/droblox-core) - Droblox core library
 - [@rbxts/dumpster](https://www.npmjs.com/package/@rbxts/dumpster) - Written by ( )
 - [@rbxts/earcut](https://www.npmjs.com/package/@rbxts/earcut)
@@ -331,6 +332,9 @@ A list of all packages for [roblox-ts](https://roblox-ts.com/).
 - [@rbxts/immersive-portals](https://www.npmjs.com/package/@rbxts/immersive-portals) - TypeScript-native immersive portal rendering for roblox-ts. Perspective-correct ViewportFrame windows, paired portal teleportation, and skybox proxies.
 - [@rbxts/immut](https://www.npmjs.com/package/@rbxts/immut) - A draft-based immutable data library based on Immer
 - [@rbxts/infinitum](https://www.npmjs.com/package/@rbxts/infinitum) - A BigNum implementation
+- [@rbxts/ink](https://www.npmjs.com/package/@rbxts/ink) - A community-made Luau port of ink, inkle's narrative scripting language
+- [@rbxts/ink-debugger](https://www.npmjs.com/package/@rbxts/ink-debugger) - Inspect story variables on an InkRoblox server during Roblox Studio playtests
+- [@rbxts/ink-roblox](https://www.npmjs.com/package/@rbxts/ink-roblox) - Multiplayer ink dialogue, NPC interactions and dialogue UI for Roblox
 - [@rbxts/input-actions](https://www.npmjs.com/package/@rbxts/input-actions) - A typed wrapper over Roblox's Input Action System for roblox-ts: schema-defined contexts, actions and bindings, rebinding with JSON saves, Server Authority, and mouse and raw-input utilities.
 - [@rbxts/input-capturer](https://www.npmjs.com/package/@rbxts/input-capturer) - A Roblox module to capture inputs and replay them later
 - [@rbxts/input-categorizer](https://www.npmjs.com/package/@rbxts/input-categorizer) - Observe the preferred input category of the player.
