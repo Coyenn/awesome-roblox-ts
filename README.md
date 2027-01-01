@@ -766,6 +766,8 @@ A list of all packages for [roblox-ts](https://roblox-ts.com/).
 - [@rbxts/signal-plus](https://www.npmjs.com/package/@rbxts/signal-plus) - A port of RobloxianDemo's Signal class.
 - [@rbxts/signals](https://www.npmjs.com/package/@rbxts/signals) - A library for reactive programming in Roblox using signals
 - [@rbxts/signals-tooling](https://www.npmjs.com/package/@rbxts/signals-tooling) - Simple, base-level tooling for working with signals in Roblox.
+- [@rbxts/signet](https://www.npmjs.com/package/@rbxts/signet) - Sealed, typed networking for Roblox: schema-typed events and calls, signed batched frames.
+- [@rbxts/signet-guards](https://www.npmjs.com/package/@rbxts/signet-guards) - SignetGuards for roblox-ts: ready-made, lag-aware server Guards for Signet. Optional and dependency-free.
 - [@rbxts/silo](https://www.npmjs.com/package/@rbxts/silo) - State management
 - [@rbxts/simple-path](https://www.npmjs.com/package/@rbxts/simple-path) - A typed port of grayzcale's simple path!
 - [@rbxts/simplepath](https://www.npmjs.com/package/@rbxts/simplepath) - Pathfinding made simple
